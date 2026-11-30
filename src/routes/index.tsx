@@ -47,7 +47,7 @@ function Index() {
         <Technologies />
         <Projects />
         <Process />
-        <Seo />
+        {/* <Seo /> */}
         <Faq />
         <Contact />
       </main>

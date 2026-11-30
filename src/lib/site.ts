@@ -2,7 +2,7 @@ import coffee from "@/assets/project-coffee.webp";
 import dental from "@/assets/project-dental.webp";
 import dashboard from "@/assets/project-dashboard.webp";
 import textile from "@/assets/project-textile.webp";
-import workspace from "@/assets/about-workspace.webp";
+import workspace from "@/assets/devlinker-about-us.webp";
 import heroObject from "@/assets/mathan.png";
 
 /** All portfolio copy and contact details live here so they can be swapped in one place. */
@@ -40,6 +40,9 @@ export const skills = [
   "Laravel",
   "Tailwind CSS",
   "Technical SEO",
+  "SEO Analysis",
+  "Meta Ads",
+  "Conversion Funnels",
   "Performance",
   "Git workflow",
 ];
