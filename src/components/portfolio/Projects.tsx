@@ -271,7 +271,7 @@ export function Projects() {
       <div className="container-x">
         <SectionLabel index="05">Selected work</SectionLabel>
         <div className="mt-8 flex flex-col justify-between gap-6 md:flex-row md:items-end">
-          <h2 className="font-display text-[clamp(3rem,9vw,8.5rem)] font-bold leading-[0.88]">
+          <h2 className="font-display text-[clamp(3rem,9vw,5.5rem)] font-bold leading-[0.88]">
             <SplitWords text="Projects" />
             <br />
             <SplitWords text="that perform." wordClassName="text-outline-primary" baseDelay={0.15} />

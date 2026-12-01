@@ -21,7 +21,7 @@ export function Services() {
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
           <div>
             <SectionLabel index="02">Services</SectionLabel>
-            <h2 className="mt-8 max-w-3xl font-display text-[clamp(2.4rem,5.5vw,4.8rem)] font-bold leading-[0.95]">
+            <h2 className="mt-8 max-w-3xl font-display text-[clamp(2.4rem,5.5vw,5.5rem)] font-bold leading-[0.95]">
               <SplitWords text="What I can build" /> <SplitWords text="for you." wordClassName="text-primary" baseDelay={0.2} />
             </h2>
           </div>

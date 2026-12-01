@@ -1,7 +1,7 @@
 import coffee from "@/assets/project-coffee.webp";
 import dental from "@/assets/project-dental.webp";
 import dashboard from "@/assets/project-dashboard.webp";
-import textile from "@/assets/project-textile.webp";
+import textile from "@/assets/project-textile.png";
 import workspace from "@/assets/devlinker-about-us.webp";
 import heroObject from "@/assets/mathan.png";
 
@@ -11,6 +11,7 @@ export const site = {
   title: "Freelance Web Developer",
   location: "Coimbatore, Tamil Nadu, India",
   email: "devlinkerinfo@gmail.com",
+  web3formsKey: import.meta.env?.["VITE_WEB3FORMS_KEY"] || "8ab489ec-cb99-4661-a4ba-fdf9a6d6bf1e",
   phone: "+91 9944263098",
   whatsapp: "91 9944263098",
   github: "https://github.com/",
@@ -27,9 +28,9 @@ export const nav = [
 ] as const;
 
 export const stats = [
-  { value: "4+", label: "Years building for the web" },
-  { value: "40+", label: "Websites delivered" },
-  { value: "25+", label: "Businesses served" },
+  { value: "2+", label: "Years building for the web" },
+  { value: "10+", label: "Websites delivered" },
+  { value: "20+", label: "Businesses served" },
 ];
 
 export const skills = [
@@ -211,10 +212,12 @@ export const projectTypes = [
   "E-commerce Website",
   "Landing Page",
   "Website Redesign",
-  "Web Application",
+  "SEO Optimization",
+  "Local SEO",
+  "Facebook & Instagram Ads (Meta Ads)",
   "Other",
 ];
 
-export const budgets = ["Under ₹25,000", "₹25,000 – ₹50,000", "₹50,000 – ₹1,00,000", "₹1,00,000+", "Not sure yet"];
+export const budgets = ["Under ₹15,000", "₹15,000 – ₹30,000", "₹30,000 – ₹60,000", "₹60,000 - ₹1,00,000", "Not sure yet"];
 
 export const assets = { heroObject, workspace };

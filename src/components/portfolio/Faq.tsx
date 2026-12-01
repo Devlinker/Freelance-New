@@ -8,7 +8,7 @@ export function Faq() {
       <div className="container-x grid gap-14 lg:grid-cols-12">
         <div className="lg:col-span-4">
           <SectionLabel index="08">FAQ</SectionLabel>
-          <h2 className="mt-8 font-display text-[clamp(2.4rem,5vw,4.2rem)] font-bold leading-[0.95]">
+          <h2 className="mt-8 font-display text-[clamp(2.4rem,5vw,5.5rem)] font-bold leading-[0.95]">
             <SplitWords text="Questions," />
             <br />
             <SplitWords text="answered." wordClassName="text-muted-foreground font-light" baseDelay={0.1} />

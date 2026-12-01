@@ -28,7 +28,7 @@ export function About() {
         </div>
 
         <motion.h2
-          className="mt-10 font-display text-[clamp(3.2rem,11vw,7rem)] font-bold uppercase leading-[0.85]"
+          className="mt-10 font-display text-[clamp(3.2rem,11vw,5.5rem)] font-bold uppercase leading-[0.85]"
           style={{ x: bigX }}
         >
           <span className="block">Two minds</span>

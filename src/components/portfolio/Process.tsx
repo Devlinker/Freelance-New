@@ -29,7 +29,7 @@ export function Process() {
     <section id="process" className="relative border-t border-border bg-surface py-28 md:py-40">
       <div className="container-x">
         <SectionLabel index="06">Process</SectionLabel>
-        <h2 className="mt-8 max-w-4xl font-display text-[clamp(2.4rem,5.5vw,4.8rem)] font-bold leading-[0.95]">
+        <h2 className="mt-8 max-w-4xl font-display text-[clamp(2.4rem,5.5vw,5.5rem)] font-bold leading-[0.95]">
           <SplitWords text="My development" /> <SplitWords text="process." wordClassName="text-primary" baseDelay={0.12} />
         </h2>
 
