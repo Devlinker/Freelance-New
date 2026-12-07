@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Menu, X } from "lucide-react";
 import { nav, site } from "@/lib/site";
-import devLinkerLogo from "@/assets/DevLinkerLogo.png";
+import devLinkerLogo from "@/assets/DevLinkerLogo.webp";
 import { scrollToId, easeOutExpo } from "./motion";
 import { cn } from "@/lib/utils";
 

@@ -54,16 +54,6 @@ export function About() {
                 height={933}
               />
 
-              <div className="absolute left-5 top-5 inline-flex items-center gap-2.5 rounded-full border border-border-strong bg-background/80 px-3.5 py-1.5 backdrop-blur-md">
-                <span className="relative flex size-2">
-                  <span className="absolute inset-0 animate-pulse-ring rounded-full bg-primary" />
-                  <span className="relative size-2 rounded-full bg-primary" />
-                </span>
-                <span className="font-mono text-[0.68rem] uppercase tracking-[0.18em] text-foreground">
-                  Dev + Growth Duo
-                </span>
-              </div>
-
               <div className="absolute inset-x-0 bottom-0 grid grid-cols-2 gap-4 border-t border-border bg-background/80 p-5 backdrop-blur-md">
                 <div>
                   <span className="eyebrow block">Based in</span>

@@ -1,11 +1,17 @@
 import coffee from "@/assets/project-coffee.webp";
 import dental from "@/assets/project-dental.webp";
 import dashboard from "@/assets/project-dashboard.webp";
-import textile from "@/assets/project-textile.png";
+import textile from "@/assets/project-textile.webp";
 import workspace from "@/assets/devlinker-about-us.webp";
-import heroObject from "@/assets/mathan.png";
+import heroObject from "@/assets/mathan.webp";
+// Services
+import Website from "@/assets/Website-Development.webp";
+import Landing from "@/assets/Landing-Page.webp";
+import Redesign from "@/assets/Website-Redesign.webp";
+import SEOAudit from "@/assets/SEO-Audit.webp";
+import SocialMedia from "@/assets/Social-Media.webp";
+import InstagramAds from "@/assets/Instagram-Ads.webp";
 
-/** All portfolio copy and contact details live here so they can be swapped in one place. */
 export const site = {
   name: "Dev Linker",
   title: "Freelance Web Developer",
@@ -52,32 +58,32 @@ export const services = [
   {
     title: "Business Website Development",
     description: "Fast, credible websites that explain what you do and turn visitors into enquiries.",
-    image: dental,
-  },
-  {
-    title: "React Development",
-    description: "Interactive interfaces and web apps built with reusable, maintainable React components.",
-    image: dashboard,
-  },
-  {
-    title: "Next.js Development",
-    description: "Search-friendly, server-rendered sites with excellent load times and clean routing.",
-    image: coffee,
-  },
-  {
-    title: "Frontend Development",
-    description: "Pixel-accurate builds from your designs — accessible, responsive and production ready.",
-    image: workspace,
+    image: Website,
   },
   {
     title: "Landing Page Development",
-    description: "Focused campaign pages designed around one goal: getting people to act.",
-    image: heroObject,
+    description: "Interactive interfaces and web apps built with reusable, maintainable React components.",
+    image: Landing,
   },
   {
     title: "Website Redesign",
+    description: "Search-friendly, server-rendered sites with excellent load times and clean routing.",
+    image: Redesign,
+  },
+  {
+    title: "Website SEO Audit",
+    description: "Pixel-accurate builds from your designs — accessible, responsive and production ready.",
+    image: SEOAudit,
+  },
+  {
+    title: "Social Media Management",
+    description: "Focused campaign pages designed around one goal: getting people to act.",
+    image: SocialMedia,
+  },
+  {
+    title: "Instagram Ads Campaign",
     description: "Modernise an outdated site without losing the content and trust you've already built.",
-    image: textile,
+    image: InstagramAds,
   },
 ];
 
@@ -182,28 +188,28 @@ export const seoPoints = [
 
 export const faqs = [
   {
-    q: "Do you provide website development services in Coimbatore?",
-    a: "Yes. I'm based in Coimbatore and work with local businesses in person or remotely — and with clients across India and abroad.",
+    q: "What services do you provide?",
+    a: "I provide Website Development, SEO Services, and Digital Marketing solutions, including Facebook and Instagram Ads to help businesses grow online.",
   },
   {
     q: "Can you create a custom website for my business?",
-    a: "Absolutely. Every site is designed and built around your brand, audience and goals — no generic templates.",
+    a: "Absolutely. I create modern, responsive and user-friendly websites tailored to your brand, business requirements and goals.",
   },
   {
-    q: "Do you develop business websites?",
-    a: "Business websites are my core work: service pages, enquiry forms, WhatsApp integration, Google-friendly structure and easy updates.",
+    q: "Do you provide SEO services to improve Google rankings?",
+    a: "Yes. I provide On-Page SEO, Off-Page SEO, Technical SEO, Local SEO and Keyword Research to improve your website's search visibility.",
   },
   {
-    q: "Can you redesign my existing website?",
-    a: "Yes. I can modernise the design, improve speed and mobile experience, and keep your existing content and search presence intact.",
+    q: "Do you manage Facebook and Instagram Ads?",
+    a: "Yes. I create and manage Meta Ads campaigns for lead generation, brand awareness, audience targeting and business growth.",
   },
   {
-    q: "Do you work with React and Next.js?",
-    a: "Yes — React and Next.js are my main tools for modern, fast websites and web applications. I also work with Laravel and PHP.",
+    q: "Can you help my business generate more leads?",
+    a: "Yes. I combine website development, SEO and Meta Ads strategies to help businesses reach potential customers and generate quality leads.",
   },
   {
-    q: "How can I start a website project with you?",
-    a: "Send a message through the form below or on WhatsApp with a short brief. I'll reply within a day to discuss scope, timeline and budget.",
+    q: "How can I start a project with DevLinker?",
+    a: "Contact me through WhatsApp or the enquiry form with your requirements. I'll get back to you to discuss the project, timeline and budget.",
   },
 ];
 
