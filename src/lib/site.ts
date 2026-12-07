@@ -20,8 +20,10 @@ export const site = {
   web3formsKey: import.meta.env?.["VITE_WEB3FORMS_KEY"] || "8ab489ec-cb99-4661-a4ba-fdf9a6d6bf1e",
   phone: "+91 9944263098",
   whatsapp: "91 9944263098",
-  github: "https://github.com/",
-  linkedin: "https://www.linkedin.com/",
+  github: "https://github.com/Devlinker",
+  linkedin: "https://www.linkedin.com/in/devlinker/",
+  instagram: "https://www.instagram.com/",
+  facebook: "https://www.facebook.com/",
 };
 
 export const nav = [
@@ -133,7 +135,7 @@ export const projects: Project[] = [
       "An online storefront for a specialty coffee roastery — warm editorial visuals, product storytelling and a smooth checkout flow.",
     tags: ["React", "Tailwind CSS", "Laravel", "MySQL"],
     image: coffee,
-    liveUrl: "#",
+    liveUrl: "/",
     githubUrl: "https://github.com/",
   },
   {
@@ -144,7 +146,7 @@ export const projects: Project[] = [
       "A calm, trustworthy clinic website with clear treatment pages and an appointment-first layout for patients on mobile.",
     tags: ["Next.js", "Tailwind CSS", "SEO"],
     image: dental,
-    liveUrl: "#",
+    liveUrl: "/",
   },
   {
     number: "03",
@@ -154,7 +156,7 @@ export const projects: Project[] = [
       "A property management dashboard that brings tenants, rent collection and maintenance requests into one focused interface.",
     tags: ["React", "Laravel", "MySQL", "REST API"],
     image: dashboard,
-    liveUrl: "#",
+    liveUrl: "/",
     githubUrl: "https://github.com/",
   },
   {
@@ -165,7 +167,7 @@ export const projects: Project[] = [
       "A complete redesign for a textile exporter — a bolder brand presence, organised product catalogue and faster pages.",
     tags: ["HTML5", "Bootstrap", "PHP", "JavaScript"],
     image: textile,
-    liveUrl: "#",
+    liveUrl: "/",
   },
 ];
 

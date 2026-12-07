@@ -1,14 +1,18 @@
-import { ArrowUp, Github, Linkedin, MessageCircle } from "lucide-react";
+import { ArrowUp } from "lucide-react";
+import { FaFacebook, FaGithub, FaInstagram, FaLinkedin, FaWhatsapp } from "react-icons/fa";
 import { nav, site } from "@/lib/site";
 import { whatsappUrl } from "@/lib/contact";
 import { Magnetic, scrollToId } from "./motion";
 
 export function Footer() {
   const socials = [
-    { label: "GitHub", href: site.github, Icon: Github },
-    { label: "LinkedIn", href: site.linkedin, Icon: Linkedin },
-    { label: "WhatsApp", href: whatsappUrl(site.whatsapp, "Hi!"), Icon: MessageCircle },
+    { label: "GitHub", href: site.github, Icon: FaGithub },
+    { label: "LinkedIn", href: site.linkedin, Icon: FaLinkedin },
+    { label: "Instagram", href: site.instagram, Icon: FaInstagram },
+    { label: "Facebook", href: site.facebook, Icon: FaFacebook },
+    { label: "WhatsApp", href: whatsappUrl(site.whatsapp, "Hi, I'm interested in your services. Please share more details.!"), Icon: FaWhatsapp },
   ];
+
   return (
     <footer className="relative border-t border-border bg-surface pt-20">
       <div className="container-x">
@@ -27,7 +31,14 @@ export function Footer() {
             <ul className="space-y-3">
               {nav.map((n) => (
                 <li key={n.id}>
-                  <a href={`#${n.id}`} onClick={(e) => { e.preventDefault(); scrollToId(n.id); }} className="link-underline text-sm">
+                  <a
+                    href={`#${n.id}`}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      scrollToId(n.id);
+                    }}
+                    className="link-underline text-sm"
+                  >
                     {n.label}
                   </a>
                 </li>
@@ -40,7 +51,10 @@ export function Footer() {
               {socials.map(({ label, href, Icon }) => (
                 <li key={label}>
                   <a href={href} target="_blank" rel="noreferrer" className="group inline-flex items-center gap-3 text-sm">
-                    <Icon className="size-4 text-muted-foreground transition-colors group-hover:text-primary" />
+                    <Icon
+                      aria-hidden="true"
+                      className="size-4 text-muted-foreground transition-colors group-hover:text-primary"
+                    />
                     <span className="link-underline">{label}</span>
                   </a>
                 </li>
