@@ -14,7 +14,7 @@ export function Footer() {
   ];
 
   return (
-    <footer className="relative border-t border-border bg-surface pt-20">
+    <footer className="relative border-t border-border bg-surface pt-12">
       <div className="container-x">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5">

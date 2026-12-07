@@ -26,7 +26,7 @@ export function Process() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start 75%", "end 55%"] });
 
   return (
-    <section id="process" className="relative border-t border-border bg-surface py-28 md:py-40">
+    <section id="process" className="relative border-t border-border bg-surface py-12 md:py-40">
       <div className="container-x">
         <SectionLabel index="06">Process</SectionLabel>
         <h2 className="mt-8 max-w-4xl font-display text-[clamp(2.4rem,5.5vw,5.5rem)] font-bold leading-[0.95]">

@@ -12,7 +12,7 @@ export function About() {
   const bigX = useTransform(scrollYProgress, [0, 1], ["6%", "-10%"]);
 
   return (
-    <section id="about" ref={ref} className="relative overflow-hidden py-28 md:py-40">
+    <section id="about" ref={ref} className="relative overflow-hidden py-12 md:py-40">
       <div
         aria-hidden
         className="ambient-glow pointer-events-none absolute -right-[15%] top-[10%] -z-10 size-[46vmax] opacity-40"

@@ -90,7 +90,7 @@ export function Nav() {
                   key={n.id}
                   href={`#${n.id}`}
                   onClick={go(n.id)}
-                  className="flex items-baseline justify-between border-b border-border py-4 font-display text-4xl font-semibold"
+                  className="flex items-baseline justify-between border-b border-border py-4 font-display text-md font-semibold"
                   initial={{ opacity: 0, y: 24 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.15 + i * 0.05, duration: 0.6, ease: easeOutExpo }}

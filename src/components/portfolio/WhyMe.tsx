@@ -21,7 +21,7 @@ export function WhyMe() {
   return (
     <section
       ref={ref}
-      className="relative overflow-hidden py-28 md:py-40"
+      className="relative overflow-hidden py-12 md:py-40"
       onPointerMove={(e) => {
         if (!rich) return;
         const r = e.currentTarget.getBoundingClientRect();

@@ -22,8 +22,8 @@ export const site = {
   whatsapp: "91 9944263098",
   github: "https://github.com/Devlinker",
   linkedin: "https://www.linkedin.com/in/devlinker/",
-  instagram: "https://www.instagram.com/",
-  facebook: "https://www.facebook.com/",
+  instagram: "https://www.instagram.com/devlinkerinfo/",
+  facebook: "https://www.facebook.com/share/1EJfXkdYok/",
 };
 
 export const nav = [

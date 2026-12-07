@@ -4,10 +4,10 @@ import { Reveal, SectionLabel, SplitWords } from "./motion";
 
 export function Faq() {
   return (
-    <section id="faq" className="border-t border-border bg-surface py-28 md:py-40">
+    <section id="faq" className="border-t border-border bg-surface py-12 md:py-40">
       <div className="container-x grid gap-14 lg:grid-cols-12">
         <div className="lg:col-span-4">
-          <SectionLabel index="08">FAQ</SectionLabel>
+          <SectionLabel index="07">FAQ</SectionLabel>
           <h2 className="mt-8 font-display text-[clamp(2.4rem,5vw,5.5rem)] font-bold leading-[0.95]">
             <SplitWords text="Questions," />
             <br />

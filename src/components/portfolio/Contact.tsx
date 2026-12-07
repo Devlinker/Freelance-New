@@ -196,12 +196,12 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="relative overflow-hidden py-28 md:py-40">
+    <section id="contact" className="relative overflow-hidden py-12 md:py-40">
       <div className="ambient-glow absolute -left-[20%] top-[20%] -z-10 size-[50vmax] opacity-60" aria-hidden />
       <div className="container-x">
-        <SectionLabel index="09">Contact</SectionLabel>
+        <SectionLabel index="08">Contact</SectionLabel>
         <h2 className="mt-8 font-display text-[clamp(3.2rem,10vw,5.5rem)] font-bold leading-[0.88]">
-          <SplitWords text="Let's Build" />
+          <SplitWords text="Let's Build" /> 
           <br />
           <SplitWords text="Your Website." wordClassName="text-primary" baseDelay={0.15} />
         </h2>

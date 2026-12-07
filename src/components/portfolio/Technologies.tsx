@@ -32,7 +32,7 @@ function Row({ items, reverse }: { items: typeof technologies; reverse?: boolean
 export function Technologies() {
   const half = Math.ceil(technologies.length / 2);
   return (
-    <section aria-labelledby="tech-heading" className="border-y border-border bg-surface py-20 md:py-28">
+    <section aria-labelledby="tech-heading" className="border-y border-border bg-surface py-12 md:py-28">
       <div className="container-x mb-12 flex flex-col justify-between gap-4 md:flex-row md:items-end">
         <SectionLabel index="04">Technologies</SectionLabel>
         <h2 id="tech-heading" className="font-display text-2xl font-semibold text-muted-foreground md:text-3xl">

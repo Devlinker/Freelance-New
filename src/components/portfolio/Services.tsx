@@ -16,7 +16,7 @@ export function Services() {
   const sy = useSpring(y, { stiffness: 180, damping: 22 });
 
   return (
-    <section id="services" className="relative bg-surface py-28 md:py-40">
+    <section id="services" className="relative bg-surface py-12 md:py-40">
       <div className="container-x">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-end">
           <div>

@@ -267,7 +267,7 @@ function BrowserProject({ p }: { p: Project }) {
 export function Projects() {
   const [p1, p2, p3, p4] = projects;
   return (
-    <section id="work" className="relative py-28 md:py-40">
+    <section id="work" className="relative py-12 md:py-40">
       <div className="container-x">
         <SectionLabel index="05">Selected work</SectionLabel>
         <div className="mt-8 flex flex-col justify-between gap-6 md:flex-row md:items-end">
