@@ -2,6 +2,7 @@
   "include": [
     "src/**/*.ts",
     "src/**/*.tsx",
+    "src/**/*.json",
     "vite.config.ts",
     "vitest.config.ts",
     "eslint.config.js"
@@ -14,6 +15,7 @@
     "types": ["vite/client", "vitest/globals"],
 
     "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
     "allowImportingTsExtensions": true,
     "verbatimModuleSyntax": false,
     "noEmit": true,

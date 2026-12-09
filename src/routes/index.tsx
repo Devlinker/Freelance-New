@@ -11,6 +11,7 @@ import { Seo } from "@/components/portfolio/Seo";
 import { Faq } from "@/components/portfolio/Faq";
 import { Contact } from "@/components/portfolio/Contact";
 import { Footer } from "@/components/portfolio/Footer";
+import { Preloader } from "@/components/portfolio/Preloader";
 import { SmoothScroll } from "@/components/portfolio/motion";
 import { site } from "@/lib/site";
 
@@ -37,6 +38,7 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <div className="grain">
+      <Preloader />
       <SmoothScroll />
       <Nav />
       <main>
