@@ -129,10 +129,10 @@ export type Project = {
 export const projects: Project[] = [
   {
     number: "01",
-    title: "Kaapi House",
+    title: "BRISK",
     category: "E-commerce Website",
     description:
-      "An online storefront for a specialty coffee roastery — warm editorial visuals, product storytelling and a smooth checkout flow.",
+      "Premium plant-based protein bar e-commerce website with interactive flavor showcases and seamless shopping experience.",
     tags: ["Next.js", "Tailwind CSS", "Laravel", "MySQL"],
     image: coffee,
     liveUrl: "https://cacaoanimation.netlify.app/",
@@ -140,10 +140,10 @@ export const projects: Project[] = [
   },
   {
     number: "02",
-    title: "SmileCraft Dental",
+    title: "RUNWAY",
     category: "Business Website",
     description:
-      "A calm, trustworthy clinic website with clear treatment pages and an appointment-first layout for patients on mobile.",
+      "An interactive fashion storefront featuring curated outfit collections, clickable product details and complete-look shopping experiences.",
     tags: ["Next.js", "Tailwind CSS", "SEO"],
     image: dental,
     liveUrl: "https://runwayanimation.netlify.app/",
