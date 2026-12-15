@@ -133,10 +133,10 @@ export const projects: Project[] = [
     category: "E-commerce Website",
     description:
       "An online storefront for a specialty coffee roastery — warm editorial visuals, product storytelling and a smooth checkout flow.",
-    tags: ["React", "Tailwind CSS", "Laravel", "MySQL"],
+    tags: ["Next.js", "Tailwind CSS", "Laravel", "MySQL"],
     image: coffee,
-    liveUrl: "/",
-    githubUrl: "https://github.com/",
+    liveUrl: "https://cacaoanimation.netlify.app/",
+    // githubUrl: "https://github.com/",
   },
   {
     number: "02",
@@ -146,7 +146,7 @@ export const projects: Project[] = [
       "A calm, trustworthy clinic website with clear treatment pages and an appointment-first layout for patients on mobile.",
     tags: ["Next.js", "Tailwind CSS", "SEO"],
     image: dental,
-    liveUrl: "/",
+    liveUrl: "https://runwayanimation.netlify.app/",
   },
   {
     number: "03",
@@ -157,7 +157,7 @@ export const projects: Project[] = [
     tags: ["React", "Laravel", "MySQL", "REST API"],
     image: dashboard,
     liveUrl: "/",
-    githubUrl: "https://github.com/",
+    // githubUrl: "https://github.com/",
   },
   {
     number: "04",

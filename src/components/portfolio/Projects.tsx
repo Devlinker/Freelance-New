@@ -45,7 +45,7 @@ function ProjectInfo({ p, className }: { p: Project; className?: string }) {
               </a>
             </Button>
           </Magnetic>
-          {p.githubUrl && (
+          {/* {p.githubUrl && (
             <Magnetic>
               <Button variant="line" size="lg" asChild>
                 <a href={p.githubUrl} target="_blank" rel="noreferrer">
@@ -53,7 +53,7 @@ function ProjectInfo({ p, className }: { p: Project; className?: string }) {
                 </a>
               </Button>
             </Magnetic>
-          )}
+          )} */}
         </div>
       </motion.div>
     </div>
